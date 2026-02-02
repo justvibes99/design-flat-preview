@@ -27,7 +27,8 @@ body {
 h1, h2, h3, h4, h5, h6,
 .hero-label,
 .section-label,
-.nav-logo {
+.nav-logo,
+.btn {
   font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
 }
 
@@ -374,7 +375,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .card-icon-primary   { background: rgba(108, 92, 231, 0.1); color: #6C5CE7; }
-.card-icon-secondary { background: rgba(212, 168, 67, 0.1); color: #D4A843; }
+.card-icon-secondary { background: rgba(107, 101, 96, 0.08); color: #6B6560; }
 .card-icon-tertiary  { background: rgba(91, 168, 160, 0.12); color: #5BA8A0; }
 
 /* --- Feature Card --- */
