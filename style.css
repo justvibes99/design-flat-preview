@@ -17,10 +17,18 @@ html {
 }
 
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
   color: #1A1A1A;
   background: #FAFAF8;
   line-height: 1.6;
+}
+
+/* --- Heading Font --- */
+h1, h2, h3, h4, h5, h6,
+.hero-label,
+.section-label,
+.nav-logo {
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
 }
 
 /* --- Utilities --- */
@@ -85,7 +93,7 @@ body {
 .hero-label {
   font-size: 0.875rem;
   font-weight: 500;
-  color: #7C5CBA;
+  color: #6C5CE7;
   margin-bottom: 1rem;
 }
 
@@ -124,7 +132,7 @@ body {
 .section-label {
   font-size: 0.8125rem;
   font-weight: 500;
-  color: #7C5CBA;
+  color: #6C5CE7;
   margin-bottom: 0.5rem;
 }
 
@@ -170,7 +178,7 @@ body {
 }
 
 .btn:focus-visible {
-  outline: 2px solid #7C5CBA;
+  outline: 2px solid #6C5CE7;
   outline-offset: 2px;
 }
 
@@ -180,11 +188,11 @@ body {
 }
 
 .btn-primary {
-  background: #7C5CBA;
+  background: #6C5CE7;
   color: #FFFFFF;
 }
-.btn-primary:hover:not(:disabled) { background: #6B4EA6; }
-.btn-primary:active:not(:disabled) { background: #5C4392; }
+.btn-primary:hover:not(:disabled) { background: #5A4BD4; }
+.btn-primary:active:not(:disabled) { background: #4A3DC0; }
 
 .btn-secondary {
   background: transparent;
@@ -223,7 +231,7 @@ body {
   line-height: 1.6;
 }
 
-.badge-primary { background: rgba(124, 92, 186, 0.1); color: #7C5CBA; }
+.badge-primary { background: rgba(108, 92, 231, 0.1); color: #6C5CE7; }
 .badge-success { background: rgba(90, 138, 108, 0.1); color: #4a7a5c; }
 .badge-warning { background: rgba(201, 150, 58, 0.12); color: #9e7520; }
 .badge-danger  { background: rgba(194, 91, 78, 0.1); color: #b04a3e; }
@@ -231,14 +239,14 @@ body {
 
 /* --- Links --- */
 .link {
-  color: #7C5CBA;
+  color: #6C5CE7;
   text-decoration: underline;
-  text-decoration-color: rgba(124, 92, 186, 0.3);
+  text-decoration-color: rgba(108, 92, 231, 0.3);
   text-underline-offset: 2px;
   transition: text-decoration-color 0.15s ease;
 }
 .link:hover {
-  text-decoration-color: #7C5CBA;
+  text-decoration-color: #6C5CE7;
 }
 
 /* --- Colors --- */
@@ -268,7 +276,7 @@ body {
 
 .color-hex {
   font-size: 0.8125rem;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'IBM Plex Mono', monospace;
   color: #9C9690;
 }
 
@@ -293,7 +301,7 @@ body {
   flex-shrink: 0;
   width: 48px;
   font-size: 0.75rem;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'IBM Plex Mono', monospace;
   color: #9C9690;
 }
 
@@ -303,8 +311,8 @@ body {
 }
 
 .type-mono {
-  font-family: 'JetBrains Mono', monospace;
-  color: #7C5CBA;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #6C5CE7;
   background: #F5F3EF;
   padding: 4px 10px;
   border-radius: 6px;
@@ -365,9 +373,9 @@ body {
   margin-bottom: 16px;
 }
 
-.card-icon-primary   { background: rgba(124, 92, 186, 0.1); color: #7C5CBA; }
+.card-icon-primary   { background: rgba(108, 92, 231, 0.1); color: #6C5CE7; }
 .card-icon-secondary { background: rgba(212, 168, 67, 0.1); color: #D4A843; }
-.card-icon-tertiary  { background: rgba(200, 107, 90, 0.12); color: #C86B5A; }
+.card-icon-tertiary  { background: rgba(91, 168, 160, 0.12); color: #5BA8A0; }
 
 /* --- Feature Card --- */
 .feature-card {
@@ -477,7 +485,7 @@ body {
 .form-group textarea:focus {
   outline: none;
   border-color: #D1CCC4;
-  box-shadow: 0 0 0 3px rgba(124, 92, 186, 0.1);
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
 }
 
 .form-group select {
@@ -510,7 +518,7 @@ body {
   height: 18px;
   border-radius: 4px;
   border: 1px solid #D1CCC4;
-  accent-color: #7C5CBA;
+  accent-color: #6C5CE7;
   cursor: pointer;
 }
 
@@ -576,7 +584,7 @@ body {
 }
 
 .shadow-card code {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'IBM Plex Mono', monospace;
   font-size: 0.75rem;
   color: #9C9690;
 }
