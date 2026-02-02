@@ -85,7 +85,7 @@ body {
 .hero-label {
   font-size: 0.875rem;
   font-weight: 500;
-  color: #C8553D;
+  color: #7C5CBA;
   margin-bottom: 1rem;
 }
 
@@ -124,7 +124,7 @@ body {
 .section-label {
   font-size: 0.8125rem;
   font-weight: 500;
-  color: #C8553D;
+  color: #7C5CBA;
   margin-bottom: 0.5rem;
 }
 
@@ -170,7 +170,7 @@ body {
 }
 
 .btn:focus-visible {
-  outline: 2px solid #C8553D;
+  outline: 2px solid #7C5CBA;
   outline-offset: 2px;
 }
 
@@ -180,11 +180,11 @@ body {
 }
 
 .btn-primary {
-  background: #C8553D;
+  background: #7C5CBA;
   color: #FFFFFF;
 }
-.btn-primary:hover:not(:disabled) { background: #B34A35; }
-.btn-primary:active:not(:disabled) { background: #9E4030; }
+.btn-primary:hover:not(:disabled) { background: #6B4EA6; }
+.btn-primary:active:not(:disabled) { background: #5C4392; }
 
 .btn-secondary {
   background: transparent;
@@ -223,7 +223,7 @@ body {
   line-height: 1.6;
 }
 
-.badge-primary { background: rgba(200, 85, 61, 0.1); color: #C8553D; }
+.badge-primary { background: rgba(124, 92, 186, 0.1); color: #7C5CBA; }
 .badge-success { background: rgba(90, 138, 108, 0.1); color: #4a7a5c; }
 .badge-warning { background: rgba(201, 150, 58, 0.12); color: #9e7520; }
 .badge-danger  { background: rgba(194, 91, 78, 0.1); color: #b04a3e; }
@@ -231,14 +231,14 @@ body {
 
 /* --- Links --- */
 .link {
-  color: #C8553D;
+  color: #7C5CBA;
   text-decoration: underline;
-  text-decoration-color: rgba(200, 85, 61, 0.3);
+  text-decoration-color: rgba(124, 92, 186, 0.3);
   text-underline-offset: 2px;
   transition: text-decoration-color 0.15s ease;
 }
 .link:hover {
-  text-decoration-color: #C8553D;
+  text-decoration-color: #7C5CBA;
 }
 
 /* --- Colors --- */
@@ -304,7 +304,7 @@ body {
 
 .type-mono {
   font-family: 'JetBrains Mono', monospace;
-  color: #C8553D;
+  color: #7C5CBA;
   background: #F5F3EF;
   padding: 4px 10px;
   border-radius: 6px;
@@ -365,9 +365,9 @@ body {
   margin-bottom: 16px;
 }
 
-.card-icon-primary   { background: rgba(200, 85, 61, 0.1); color: #C8553D; }
-.card-icon-secondary { background: rgba(61, 124, 107, 0.1); color: #3D7C6B; }
-.card-icon-tertiary  { background: rgba(212, 168, 67, 0.12); color: #b8912a; }
+.card-icon-primary   { background: rgba(124, 92, 186, 0.1); color: #7C5CBA; }
+.card-icon-secondary { background: rgba(212, 168, 67, 0.1); color: #D4A843; }
+.card-icon-tertiary  { background: rgba(200, 107, 90, 0.12); color: #C86B5A; }
 
 /* --- Feature Card --- */
 .feature-card {
@@ -477,7 +477,7 @@ body {
 .form-group textarea:focus {
   outline: none;
   border-color: #D1CCC4;
-  box-shadow: 0 0 0 3px rgba(200, 85, 61, 0.1);
+  box-shadow: 0 0 0 3px rgba(124, 92, 186, 0.1);
 }
 
 .form-group select {
@@ -510,7 +510,7 @@ body {
   height: 18px;
   border-radius: 4px;
   border: 1px solid #D1CCC4;
-  accent-color: #C8553D;
+  accent-color: #7C5CBA;
   cursor: pointer;
 }
 
